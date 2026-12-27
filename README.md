@@ -1,1 +1,31 @@
-# Project-J-Revival
+# Project J
+
+A community-built virtual worlds platform prototype inspired by the 2020–2022 era of online social game websites.
+
+## Current build
+
+The first responsive homepage prototype is live in this repository:
+- **Discover page** with featured experience cards
+- **Search and category filters** that work in the browser
+- **Marketplace and creator-tool preview dialogs**
+- **Login and sign-up preview dialogs** (no account data is collected)
+- **Responsive desktop and mobile layouts**, including mobile bottom navigation
+
+## Run locally
+
+Open `index.html` in a modern browser. The page uses Google Fonts for Inter; it has system-font fallbacks.
+
+## Planned milestones
+
+1. Backend foundation and database
+2. Accounts, sessions, profiles, and social features
+3. Avatar editor, original rigs, inventory, and catalog
+4. Virtual currency and item transactions
+5. Experience discovery and game runtime integration
+6. Badges, moderation, and administration
+
+## Important scope note
+
+This repository currently contains an original front-end prototype. It is **not yet a complete revival platform** and does not include Roblox services, Roblox client code, game servers, avatar rigs, or a ready-made avatar-item catalog. Those systems must be implemented or integrated separately, using assets and software that we have permission to use.
+
+MercuryCore is being evaluated as a possible backend foundation; it has not yet been imported or connected to this repository.
