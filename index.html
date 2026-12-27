@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17191f">
+  <meta name="description" content="Project J — a community-built virtual worlds platform.">
+  <title>Project J — Play, create, explore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Project J home"><span class="brand-mark">J</span><span>PROJECT J</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="discover">Discover</button>
+      <button class="nav-link" data-view="market">Marketplace</button>
+      <button class="nav-link" data-view="create">Create</button>
+    </nav>
+    <div class="top-actions">
+      <button class="btn btn-quiet" id="loginButton">Log in</button>
+      <button class="btn btn-primary" id="signupButton">Sign up</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> YOUR NEXT WORLD STARTS HERE</span>
+        <h1>Play something<br><span>unforgettable.</span></h1>
+        <p>Explore community-made worlds, meet other players, and bring your own ideas to life.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" id="exploreButton">Explore experiences <span aria-hidden="true">→</span></button>
+          <button class="btn btn-outline btn-large" data-view="create">Start creating</button>
+        </div>
+        <div class="hero-note"><span class="online-dot"></span> A growing universe made by its community</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract colorful virtual world illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet planet-main"><span>J</span></div>
+        <div class="planet planet-small"></div><div class="planet planet-mini"></div>
+        <div class="art-card"><span class="art-icon">✦</span><div><b>Make it yours</b><small>Build. Share. Explore.</small></div></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="experiences">
+      <div class="section-heading">
+        <div><span class="eyebrow muted">FIND YOUR NEXT ADVENTURE</span><h2>Featured experiences</h2></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search experiences..." aria-label="Search experiences"></div>
+      </div>
+      <div class="category-row" id="categoryRow">
+        <button class="chip selected" data-category="All">All</button>
+        <button class="chip" data-category="Adventure">Adventure</button>
+        <button class="chip" data-category="Social">Social</button>
+        <button class="chip" data-category="Obby">Obby</button>
+        <button class="chip" data-category="Roleplay">Roleplay</button>
+      </div>
+      <div class="experience-grid" id="experienceGrid">
+        <article class="experience-card" data-name="Neon District" data-category="Adventure"><div class="game-thumb thumb-neon"><span class="thumb-tag">FEATURED</span><div class="city-shape"></div><b>NEON<br>DISTRICT</b></div><div class="game-info"><div><h3>Neon District</h3><p>Explore • Adventure</p></div><span class="player-count">◉ 1.2K</span></div></article>
+        <article class="experience-card" data-name="Cloudbound" data-category="Obby"><div class="game-thumb thumb-cloud"><span class="thumb-symbol">☁</span><b>CLOUDBOUND</b><small>THE SKY IS YOURS</small></div><div class="game-info"><div><h3>Cloudbound</h3><p>Obby • Platformer</p></div><span class="player-count">◉ 846</span></div></article>
+        <article class="experience-card" data-name="Cozy Corner" data-category="Social"><div class="game-thumb thumb-cozy"><span class="thumb-symbol">✿</span><b>COZY CORNER</b><small>HANG OUT & RELAX</small></div><div class="game-info"><div><h3>Cozy Corner</h3><p>Social • Hangout</p></div><span class="player-count">◉ 532</span></div></article>
+        <article class="experience-card" data-name="Metro Life" data-category="Roleplay"><div class="game-thumb thumb-metro"><span class="thumb-symbol">▥</span><b>METRO LIFE</b><small>YOUR CITY. YOUR STORY.</small></div><div class="game-info"><div><h3>Metro Life</h3><p>Roleplay • City</p></div><span class="player-count">◉ 2.4K</span></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No experiences match that search yet.</p>
+    </section>
+
+    <section class="creator-banner">
+      <div><span class="eyebrow">GOT AN IDEA?</span><h2>Your imagination belongs here.</h2><p>Make a world, share it with the community, and see where it goes.</p></div>
+      <button class="btn btn-light" data-view="create">Explore creator tools <span>→</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">J</span><span>PROJECT J</span></a><span>Community-powered virtual worlds.</span><span>Early development preview</span></footer>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-tab active" data-view="discover"><span>⌂</span>Discover</button>
+    <button class="mobile-tab" data-view="market"><span>▦</span>Market</button>
+    <button class="mobile-tab" data-view="create"><span>＋</span>Create</button>
+    <button class="mobile-tab" id="mobileProfile"><span>◯</span>Profile</button>
+  </nav>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <span class="brand-mark modal-mark">J</span>
+      <h2 id="modalTitle">Welcome to Project J</h2>
+      <p id="modalText">Accounts are not connected yet. This is an early interface preview.</p>
+      <button class="btn btn-primary modal-ok" id="modalOk">Got it</button>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
