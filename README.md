@@ -15,6 +15,12 @@ The first responsive homepage prototype is live in this repository:
 
 Open `index.html` in a modern browser. The page uses Google Fonts for Inter; it has system-font fallbacks.
 
+## Database foundation
+
+- `database/schema.sql` defines SQLite / Cloudflare D1 tables for accounts, profiles, sessions, social connections, inventory, avatar outfits, wallets, experiences, and badges.
+- `database/README.md` documents security rules and the planned API routes.
+- The schema is committed but is not yet applied to a live database or connected to a backend.
+
 ## Planned milestones
 
 1. Backend foundation and database
