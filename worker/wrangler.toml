@@ -1,0 +1,12 @@
+name = "project-j-api"
+main = "src/index.js"
+compatibility_date = "2026-12-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "project-j"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Set this to the exact origin serving the frontend, for example:
+# ALLOWED_ORIGIN = "https://your-site.example"
