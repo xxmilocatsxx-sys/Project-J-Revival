@@ -34,6 +34,7 @@ MercuryCore is being evaluated as a possible backend foundation; it has not yet 
 
 - [Avatar editor preview](avatar.html) — body, clothing, accessory and face category tabs with a placeholder character.
 - [Marketplace preview](catalog.html) — searchable and filterable sample item cards.
+- [Player profile preview](profile.html) — sample player identity, profile tabs, stats and follow-button placeholder.
 - `features.css` and `features.js` — shared styling and browser-side demo interactions for these pages.
 
 These pages are interface prototypes. They do not yet load 3D rigs or real avatar assets, save outfits, manage ownership, or process purchases. The sample item names, icons and prices are demonstration data only.
