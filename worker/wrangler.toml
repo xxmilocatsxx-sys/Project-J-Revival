@@ -1,5 +1,6 @@
 name = "project-j-api"
 main = "src/index.js"
+migrations_dir = "migrations"
 compatibility_date = "2026-12-27"
 
 [[d1_databases]]
