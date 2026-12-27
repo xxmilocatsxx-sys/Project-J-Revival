@@ -19,7 +19,7 @@ Registration, login, logout, session cookies, profile editing, following, invent
 ## Configure Cloudflare
 
 1. Create a D1 database named `project-j`.
-2. Apply `database/schema.sql` to that database after reviewing it.
+2. From the `worker/` directory, apply the checked-in migration with `wrangler d1 migrations apply project-j --remote`. The migration is in `worker/migrations/` and is configured in `wrangler.toml`.
 3. Replace the placeholder `database_id` in `wrangler.toml` with the D1 database ID.
 4. Set `ALLOWED_ORIGIN` to the exact frontend origin if the frontend is hosted on a different domain. Do not use `*`.
 5. Deploy this Worker only after the binding and origin are configured.
