@@ -48,3 +48,10 @@ These pages are interface prototypes. They do not yet load 3D rigs or real avata
 ## Next implementation step
 
 Inspect and select a legal backend foundation, then define the account, profile, inventory, catalog and experience data contracts before connecting any real asset archive.
+
+## API Worker foundation
+
+- `worker/src/index.js` contains read-only Cloudflare Worker routes for API health, published catalog items, public experiences, and public player profiles.
+- `worker/wrangler.toml` is a D1 binding template; its database ID is intentionally a placeholder.
+- `worker/README.md` explains setup and the current API limits.
+- The Worker source is committed but is **not deployed** and has **not** been connected to a live D1 database. Authentication and write routes are not enabled.
