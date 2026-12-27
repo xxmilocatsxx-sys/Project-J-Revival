@@ -53,5 +53,6 @@ Inspect and select a legal backend foundation, then define the account, profile,
 
 - `worker/src/index.js` contains read-only Cloudflare Worker routes for API health, published catalog items, public experiences, and public player profiles.
 - `worker/wrangler.toml` is a D1 binding template; its database ID is intentionally a placeholder.
+- `worker/migrations/0001_initial_schema.sql` is the initial D1 migration, configured through the Worker migrations directory.
 - `worker/README.md` explains setup and the current API limits.
 - The Worker source is committed but is **not deployed** and has **not** been connected to a live D1 database. Authentication and write routes are not enabled.
